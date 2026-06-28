@@ -13,7 +13,7 @@
 
 1. **Clone or Download:**
 
-    - Clone this repository using `git clone https://github.com/tsgrgo/windows-update-disabler.git` or download it as a ZIP file and extract it.
+    - Clone this repository using `git clone [https://github.com/ARif0101-prog/Windows-update-disable.git]` or download it as a ZIP file and extract it.
 
 2. **Check for Active Updates:**
 
